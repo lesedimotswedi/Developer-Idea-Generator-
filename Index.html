@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Developer Idea Generator 💡</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+           <h1> Welcome To The Developer Idea Generator! 💡 </h1>
+             <Button class="glow" onclick="showSecondPage()">Lets Get Started </Button> 
+        </div>  
+    </header>
+    
+        <main>
+            <div class="second-page" id="secondPage">
+              <h1> Hi Future Coder💻 </h1>
+            
+               <p>It’s awesome to see you trading scrolling for creating! <br>
+
+                 Get ready to turn curiosity into code and start building your own digital adventures!
+               </p>
+            <br> 
+                <p> But first, tell us a little about yourself. </p>
+
+              <Button class="glow second-button" onclick="showThirdPage()">Ok</Button> 
+            </div>
+
+            <div class="third-page" id="thirdPage">
+              <h2> Let's get to know you better! </h2>
+            <form>
+                <label for="name">name:</label><br>
+                <input type="text" id="name" name="name"><br><br>
+                <label for="age">age:</label><br>
+                <input type="text" id="age" name="age"><br><br> 
+            
+            </form>
+
+               <Button class="third-button" onclick="showDifficultyPage()">Next</Button> 
+
+            </div>
+
+            <div class="difficulty-page" id="difficultyPage">
+                <h1> Which difficulty level do you want to engage with today?</h1>
+
+                <select id="difficulty" name="difficulty">
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>    
+                </select>
+                    <Button class="glow" onclick="showProjectsPage()">Continue</Button>
+            </div> 
+
+            <div class="projects-page" id="projectsPage">
+                <h2>Choose Your Project Challenge!</h2> 
+                  <p>Pick one of these awesome projects to get started:</p>
+                   
+                  
+                  <div class="projects-container">
+                    <div class="project-card" onclick="selectProject(1)">
+                        <img id="project1-image" src="" alt="Project Image" class="project-image">
+                        <h3 id="project1-title">Project 1</h3>
+                        <p id="project1-desc">Description here</p>
+                    </div> 
+
+                    <div class="project-card" onclick="selectProject(2)">
+                        <img id="project2-image" src="" alt="Project Image" class="project-image">
+                        <h3 id="project2-title">Project 2</h3>
+                        <p id="project2-desc">Description here</p>
+                  </div>  
+
+                    <div class="project-card" onclick="selectProject(3)"> 
+                        <img id="project3-image" src="" alt="Project Image" class="project-image">
+                        <h3 id="project3-title">Project 3</h3>
+                        <p id="project3-desc">Description here</p>
+                    </div>
+
+                </div>
+            </div> 
+
+            <div class="project-details-page" id="projectDetailsPage">
+                <h1>Project Details</h1>
+                
+                <div class="project-details-container">
+                    <div class="project-detail-card">
+                        <div class="project-detail-image">
+                            <img id="selected-project-image" src="" alt="Project Image" class="details-image">
+                        </div>
+                        <h2 id="selected-project-title">Project Title</h2>
+                        <p id="selected-project-desc">Project Description</p>
+                        <p id="selected-project-difficulty">Difficulty: <span id="difficulty-level"></span></p>
+                    </div>
+                </div>
+                
+                <div class="project-details-buttons">
+                    <Button class="glow" onclick="startProject()">Start Project</Button>
+                    <Button class="glow" onclick="backToProjects()">Choose Different Project</Button>
+                    <Button class="glow" onclick="backToDifficulty()">Change Difficulty Level</Button>
+                </div>
+            </div>
+
+    </main>
+        
+</body>
+</html>
